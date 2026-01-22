@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Reactive Calculator (RxJS)</title>
+</head>
+<body>
+
+  <h2>Reactive Calculator</h2>
+
+  <input type="number" id="numA" placeholder="Number A">
+  <input type="number" id="numB" placeholder="Number B">
+
+  <br><br>
+
+  <select id="operation">
+    <option value="add">Add (+)</option>
+    <option value="sub">Subtract (-)</option>
+    <option value="mul">Multiply (×)</option>
+    <option value="div">Divide (÷)</option>
+  </select>
+
+  <h3>Result: <span id="result">0</span></h3>
+
+  <!-- RxJS CDN -->
+  <script src="https://unpkg.com/rxjs@7/dist/bundles/rxjs.umd.min.js"></script>
+  <script src="app.js"></script>
+
+</body>
+</html>
